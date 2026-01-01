@@ -1,0 +1,9 @@
+<h2>Waste Tracking</h2>
+
+<button (click)="loadWaste()">Load Waste</button>
+
+<ul>
+  <li *ngFor="let waste of wasteList">
+    {{ waste }}
+  </li>
+</ul>
